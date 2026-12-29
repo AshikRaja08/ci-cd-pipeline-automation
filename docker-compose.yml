@@ -1,0 +1,14 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: ashik-cicd-app:v1
+
+    container_name: ashik-cicd-container
+
+    ports:
+      - "8080:80"
+
+    restart: unless-stopped
